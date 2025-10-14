@@ -16,6 +16,21 @@ When we’re brainstorming, we tend to ask *“What else could we try?”* and *
 
 *Above all, we do it for the love of the game.*
 
+## Tech stack
+
+<p>
+  <img src="../assets/tech/python.svg" width="36" height="36" alt="Python" title="Python">&emsp;
+  <img src="../assets/tech/pytorch.svg" width="36" height="36" alt="PyTorch" title="PyTorch">&emsp;
+  <img src="../assets/tech/opencv.svg" width="36" height="36" alt="OpenCV" title="OpenCV">&emsp;
+  <img src="../assets/tech/huggingface.svg" width="36" height="36" alt="Hugging Face Transformers" title="Hugging Face Transformers">&emsp;
+  <img src="../assets/tech/numpy.svg" width="36" height="36" alt="NumPy" title="NumPy">&emsp;
+  <img src="../assets/tech/scikitlearn.svg" width="36" height="36" alt="scikit-learn" title="scikit-learn">&emsp;
+  <img src="../assets/tech/fastapi.svg" width="36" height="36" alt="FastAPI" title="FastAPI">&emsp;
+  <img src="../assets/tech/docker.svg" width="36" height="36" alt="Docker" title="Docker">
+</p>
+
+*and many more.....*
+
 ## Projects
 
 | Project | What it does |
@@ -29,6 +44,10 @@ When we’re brainstorming, we tend to ask *“What else could we try?”* and *
 | [TalentScope](https://github.com/DataByte-NITT/TalentScope) | Helps hiring managers review résumés by scoring each candidate against the job requirements. |
 | [ThreatFlix](https://github.com/DataByte-NITT/threatFlix) | Connects events such as failed logins and account changes so analysts can investigate suspicious activity. |
 
----
+## Connect with us
+
+We write about machine learning and AI on [our Medium page](https://medium.com/@databyte.club), where we’ve explored topics like voice cloning and the role of AI in Chandrayaan-3.
+
+Have a question, a project idea, or a collaboration in mind? Email us at <databyte346@gmail.com>.
 
 **Club heads** · [@rithik2812](https://github.com/rithik2812) and [@dhaneswaranduraivelu1234-maker](https://github.com/dhaneswaranduraivelu1234-maker)
